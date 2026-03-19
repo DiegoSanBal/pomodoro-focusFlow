@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FocusFlow</string>
+    <string name="timer_channel_name">Timer Notifications</string>
+    <string name="timer_channel_description">Notifications for Pomodoro timer events</string>
+    
+    <!-- Timer Screen -->
+    <string name="focus_time">Focus Time</string>
+    <string name="short_break">Short Break</string>
+    <string name="long_break">Long Break</string>
+    <string name="start">Start</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="reset">Reset</string>
+    <string name="skip">Skip</string>
+    <string name="stop">Stop</string>
+
+    <!-- Statistics -->
+    <string name="statistics">Statistics</string>
+    <string name="day_streak">Day Streak</string>
+    <string name="total_focus">Total Focus</string>
+    <string name="this_week">This Week</string>
+    <string name="focus_trends">Focus Trends</string>
+    <string name="achievements">Achievements</string>
+    
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="timer_duration">Timer Duration</string>
+    <string name="focus_duration">Focus Duration</string>
+    <string name="short_break_duration">Short Break</string>
+    <string name="long_break_duration">Long Break</string>
+    <string name="sessions_until_long_break">Sessions until long break</string>
+    <string name="notifications">Notifications</string>
+    <string name="sound_effects">Sound Effects</string>
+    <string name="vibration">Vibration</string>
+    <string name="appearance">Appearance</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="dynamic_colors">Dynamic Colors</string>
+    <string name="focus_mode">Focus Mode</string>
+    <string name="auto_start_breaks">Auto-start Breaks</string>
+    <string name="keep_screen_awake">Keep Screen Awake</string>
+    
+    <!-- Content Descriptions -->
+    <string name="cd_timer_display">Timer display showing remaining time</string>
+    <string name="cd_start_timer">Start timer</string>
+    <string name="cd_pause_timer">Pause timer</string>
+    <string name="cd_reset_timer">Reset timer</string>
+    <string name="cd_skip_session">Skip current session</string>
+    <string name="cd_completed_session">Completed session</string>
+    <string name="cd_remaining_session">Remaining session</string>
+    <string name="cd_session_progress">Session %1$d of %2$d</string>
+</resources>
